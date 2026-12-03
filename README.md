@@ -7,7 +7,7 @@ SHT31 membaca suhu dan kelembapan, ESP32 menyalakan lampu pijar lewat
 relay saat suhu turun dan mematikannya saat suhu naik, semua angka tampil
 di LCD, dan buzzer berbunyi bila suhu keluar dari batas aman.
 
-> 🎥 **Video demo (YouTube Shorts):** link menyusul setelah upload
+> 🎥 **Video demo (YouTube Shorts):** https://youtube.com/shorts/NPcAcAKU96c
 
 ## Angka yang dipakai alat ini
 
